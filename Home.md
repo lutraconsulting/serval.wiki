@@ -10,8 +10,8 @@ Any changes are immediately written to disk. Make a copy of your precious raster
 
 1. Choose a raster to modify (refresh the list if needed)
 1. Pick the plugin maptool. 
-1. Click a pixel
-1. Give it a new value and hit Enter
+1. Click on a pixel
+1. Give it a new value and hit Enter.
 
 That's it.
 
