@@ -4,7 +4,7 @@ Serval is a QGIS plugin for setting raster pixel value.
 
 ## How to use
 
-![Serval](http://rivergis.com/others/serval_example.png)
+![Serval](http://rivergis.com/others/serval.png)
 
 Any changes are immediately written to disk. Make a copy of your precious raster.
 
