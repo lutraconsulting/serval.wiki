@@ -17,7 +17,7 @@ That's it.
 
 ## Known issues
 
-On Windows objects of GDAL Python API are not properly deleted on plugin unload when closing QGIS and that causes Python to crash. See QGIS issue [#13061](http://hub.qgis.org/issues/13061).
+On Windows GDAL Python API objects (gdal_array namely) are not properly deleted on plugin unload when closing QGIS and that causes Python to crash. See QGIS issue [#13061](http://hub.qgis.org/issues/13061).
 
 ## License
 
