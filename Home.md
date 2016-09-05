@@ -32,6 +32,9 @@ The plugin tries to get NoData value defined for the first band. If NoData is no
   * set a new NoData value to the raster source
   * define user additional NoData value in raster properties dialog.
 
+## Undo/Redo
+There is a history of changes for each raster layer. Un/Redoing is always done for active layer.
+
 ## Known issues
 
 When upgrading, QGIS needs to be restarted.
