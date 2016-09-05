@@ -9,7 +9,7 @@ Serval is a QGIS plugin for setting raster cell values.
 ![Serval](https://raw.githubusercontent.com/erpas/serval/master/img/serval_toolbar.png)
 
 1. Select a raster in the layers panel.
-1. Pick the plugin maptool (if Serval dock widget is not visible, turn it on in View > Panels)
+1. Pick the plugin maptool (if Serval dock widget is not visible, turn it on in View > Toolbars)
 1. Choose the plugin mode:
   * probing,
   * drawing,
