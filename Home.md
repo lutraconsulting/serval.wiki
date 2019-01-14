@@ -1,12 +1,13 @@
 # Serval wiki
 
-Serval is a QGIS plugin for setting raster cell values. 
+Serval is a QGIS plugin for manipulating raster cell values. 
 
 **Warning**: Any changes are immediately written to disk. Make a copy of your precious raster.
 
 ## How to use
 
-![Serval](https://raw.githubusercontent.com/erpas/serval/master/img/serval_toolbar.png)
+![Serval](https://github.com/erpas/serval/blob/master/Serval/img/serval_toolbar.png)
+
 
 1. Select a raster in the layers panel.
 1. Pick the plugin maptool (if Serval dock widget is not visible, turn it on in View > Toolbars)
@@ -16,10 +17,10 @@ Serval is a QGIS plugin for setting raster cell values.
   * erasing (applying a NoData value)
 
 ### Probing mode
-When a raster cell is clicked bands values are shown in spinbox(es). Change them and hit Enter. Done.
+When a raster cell is clicked bands values are shown in spin box(es). Change them and hit Enter. Done.
 
 ### Drawing mode
-Set bands values and click raster cells that should get the values. For 3 bands rasters a color can be chosen from native QGIS color picker.
+Set bands values in spin boxes and click raster cells that should get the values. For 3 bands rasters, a color can be chosen from native QGIS color picker.
 
 ### Erasing mode
 This tool applies a NoData value to raster cells. Plugin tries to read the source NoData and then user defined additional NoData value (see raster properties dialog 'Transparency'). One of these values must be defined for erasing.
