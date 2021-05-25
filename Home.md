@@ -1,3 +1,6 @@
+# This wiki is outdated
+Please see https://github.com/lutraconsulting/serval/blob/master/Serval/docs/user_manual.md
+
 # Serval wiki
 
 Serval is a QGIS plugin for manipulating raster cell values. 
